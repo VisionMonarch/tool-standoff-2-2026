@@ -1,0 +1,4 @@
+# runtime pins for tool-standoff-2-2026 (e2fn-814cb6)
+click>=8,<9
+rich
+# sht5-bfcc
