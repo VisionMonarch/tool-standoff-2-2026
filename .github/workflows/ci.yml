@@ -1,0 +1,9 @@
+name: sh-e2fn814cb6
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# mq7v-ce2a
