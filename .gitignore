@@ -1,0 +1,7 @@
+# e2fn-814cb6
+*.gem
+*.tsbuildinfo
+*.pyc
+.venv/
+tmp/
+# 2tg9-a26f
