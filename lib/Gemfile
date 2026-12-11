@@ -1,0 +1,5 @@
+# tool-standoff-2-2026 gems (build e2fn-814cb6)
+source "https://rubygems.org"
+
+gem "rspec"
+# e9sa-d45b
