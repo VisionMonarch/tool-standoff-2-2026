@@ -1,0 +1,15 @@
+{
+  "build": "e2fn-814cb6",
+  "stack": [
+    "typescript",
+    "ruby",
+    "python"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 419,
+  "rev": "n9tq-0cb8"
+}
